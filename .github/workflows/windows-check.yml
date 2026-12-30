@@ -27,6 +27,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq clang lld gcc-mingw-w64-x86-64
+          sudo ln -sf libmoldname.a /usr/x86_64-w64-mingw32/lib/liboldnames.a
           # Blood peaks above the memory available on some runners.
           packaging/ci/provision-compiler-memory.sh
           # Use the same pinned Blood installer as install.sh without building a Linux browser.
