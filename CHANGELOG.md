@@ -37,6 +37,8 @@ All notable changes to Blood Browser are documented in this file.
 
 ### Fixed
 
+- PowerShell tab completion lists the commands again. It reads the sections of the new
+  command-line help.
 - `Page.addScriptToEvaluateOnNewDocument` with `runImmediately` and a `worldName`
   makes that isolated world at once even when `source` is empty, as Chrome does.
 - The `fill` tool sets date, time, month, week, range and color inputs, and fails
